@@ -12,7 +12,7 @@ How requirements actually get collected: what to read, who to ask, how to run th
 |---|---|---|
 | :spiral_calendar: [Elicitation plan](kit/elicitation-plan.md) | Decide techniques and sequence before the first meeting | 7 techniques compared, 5-week sequence, stakeholder coverage |
 | :busts_in_silhouette: [Workshop facilitation](kit/workshop-facilitation.md) | Run a 90-minute session that ends in decisions | Agenda, 7 facilitation moves, 7 rule-finding questions, scorecard |
-| :speaking_head: [Interview guide](kit/interview-guide.md) | Get facts from 1 person in 45 minutes | 25 questions across 5 roles, answer-to-requirement table |
+| :speaking_head: [Interview guide](kit/interview-guide.md) | Get facts from 1 person in 45 minutes | 24 questions across 5 roles, answer-to-requirement table |
 | :page_with_curl: [Document analysis and data requests](kit/document-analysis-and-data-requests.md) | Read first, then ask for the right data | Document register, contradiction log, request list |
 
 ## Case studies
