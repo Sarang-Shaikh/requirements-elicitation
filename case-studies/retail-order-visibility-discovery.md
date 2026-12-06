@@ -6,12 +6,11 @@
 |---|---|
 | **Engagement** | Where-is-my-order contact reduction at an Australian furniture and homewares retailer |
 | **My role** | Project lead, product and business analysis |
-| **Starting belief in the business** | Customers call because they have no order information |
 | **What the evidence showed** | Basic information existed. Stale, expiring and hidden states drove the calls |
 
 ## 1. The elicitation problem
 
-Everyone agreed contact volume was too high. There were 3 different explanations, held by customer experience, digital systems and operations. Each was partly right. Requirements written from any 1 of them would have fixed the wrong thing.
+Everyone agreed contact volume was too high. Several explanations were in play across customer experience, digital systems and operations. Requirements written from any single one risked fixing the wrong thing.
 
 ## 2. Approach
 
@@ -33,18 +32,18 @@ Everyone agreed contact volume was too high. There were 3 different explanations
 | Information not available | Visibility: status, milestones, holds | Digital |
 | Promise broken or timing unclear | Better dates and proactive notice | Operations and supply |
 
-Asked of stakeholders and then checked against data, it showed both causes were present in different segments. They became separate requirement groups with separate owners.
+The two causes need different fixes, so they are treated as separate requirement groups with separate owners and validated with stakeholders against the data.
 
-## 4. Findings that only came from digging
+## 4. Findings and the requirements they created
 
-| Finding | How it was found | Requirement it created |
-|---|---|---|
-| 98% of SMS automation worked | Message logs | Fix the 2% tail and peak failures, not rebuild messaging |
-| Tracking links expired after 24 hours | Walking the customer journey | Links that do not expire |
-| Orders on hold were invisible to customers and staff | System documentation | Hold reason shown on the order |
-| Port and warehouse milestones lived in spreadsheets | Operations interviews | Milestones captured as data |
-| Store-created and web-created accounts did not match | Failed lookups | Account matching rule |
-| 3 service models ran under 1 brand | Comparing fulfilment paths | Expectation set per path |
+| Finding | Requirement it created |
+|---|---|
+| 98% of SMS automation worked | Fix the 2% tail and peak failures, not rebuild messaging |
+| Tracking links expired after 24 hours | Links that do not expire |
+| Orders on hold were invisible to customers and staff | Hold reason shown on the order |
+| Port and warehouse milestones lived in spreadsheets | Milestones captured as data |
+| Store-created and web-created accounts did not match | Account matching rule |
+| 3 service models ran under 1 brand | Expectation set per path |
 
 ## 5. Techniques used
 
