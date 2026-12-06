@@ -1,5 +1,6 @@
 # :mag_right: Requirements Elicitation
 
+[![Docs check](https://github.com/Sarang-Shaikh/requirements-elicitation/actions/workflows/docs-check.yml/badge.svg)](https://github.com/Sarang-Shaikh/requirements-elicitation/actions/workflows/docs-check.yml)
 ![Kit](https://img.shields.io/badge/kit-4%20guides-0F766E?style=flat-square)
 ![Case studies](https://img.shields.io/badge/case%20studies-3-2563EB?style=flat-square)
 ![Worked examples](https://img.shields.io/badge/worked%20examples-every%20file-475569?style=flat-square)
