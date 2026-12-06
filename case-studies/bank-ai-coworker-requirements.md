@@ -6,7 +6,7 @@
 |---|---|
 | **Engagement** | AI co-worker for a shared operations inbox at a bank |
 | **My role** | Business Analyst: discovery, design, requirements and delivery artefacts |
-| **Starting point** | A process run by hand, documents of mixed age, and SMEs with little spare time |
+| **Starting point** | A process run by hand, with knowledge spread across documents, screenshots, spreadsheets and SMEs |
 | **End point** | 63 functional and 15 non-functional requirements, 19 user stories in 6 epics, 71 UAT checks, 77 developer stories |
 
 ## 1. The elicitation problem
@@ -41,7 +41,7 @@ The knowledge was spread across procedure documents, spreadsheets, screenshots o
 | 1 unknown gated 3 integrations: how to derive the customer identifier from an email | Logged as 1 blocking question with 1 owner, so 3 teams were not chasing it separately |
 | A source document contained a likely copy-and-paste error in a rule | Marked do not build as written and raised. Not silently corrected |
 | An important fact was confirmed in a meeting but not in any document | Recorded as verbal confirmed, kept apart from document confirmed, and chased in writing |
-| An API contract contained 10 items I had inferred | Introduced a standing inference audit before every handoff |
+| A draft API contract was found to contain 10 inferred items | Introduced a standing inference audit before every handoff |
 | Samples needed for classifier design were customer emails | Requested redacted samples through the client's own process |
 
 ## 5. Conventions that came out of it
