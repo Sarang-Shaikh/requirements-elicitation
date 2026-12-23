@@ -37,6 +37,8 @@ Pick by the situation, not by habit. Most engagements use 3 or 4 of these in seq
 | The numbers are disputed | Data request | Workshop with the data on screen |
 | Many users, little time | Survey | 5 follow-up interviews |
 | Stakeholders keep changing their minds | Prototype review | Workshop to confirm |
+| Inputs vary widely | Sample analysis of real cases | Interviews on the exceptions |
+| Parties cannot meet | Structured documents with question lists | Written confirmation of each answer |
 
 ## Case studies
 
@@ -55,17 +57,6 @@ Pick by the situation, not by habit. Most engagements use 3 or 4 of these in seq
 5. Log every question as ANSWERED, PARTIAL or OPEN, with an owner.
 6. Tag every statement confirmed, inferred or to be confirmed.
 7. Never silently correct a source. Raise it.
-
-## Technique chooser
-
-| Situation | Technique |
-|---|---|
-| Procedures and specifications exist | Document analysis |
-| Work is repetitive and on screen | Observation |
-| Knowledge sits with a few people | Interviews |
-| Teams must agree a rule | Workshop |
-| Inputs vary widely | Sample analysis |
-| Parties cannot meet | Structured documents with question lists |
 
 ## Related
 
