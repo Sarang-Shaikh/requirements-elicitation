@@ -1,16 +1,17 @@
 # :mag_right: Requirements Elicitation
 
 [![Docs check](https://github.com/Sarang-Shaikh/requirements-elicitation/actions/workflows/docs-check.yml/badge.svg)](https://github.com/Sarang-Shaikh/requirements-elicitation/actions/workflows/docs-check.yml)
-![Kit](https://img.shields.io/badge/kit-4%20guides-0F766E?style=flat-square)
+![Kit](https://img.shields.io/badge/kit-5%20guides-0F766E?style=flat-square)
 ![Case studies](https://img.shields.io/badge/case%20studies-3-2563EB?style=flat-square)
 ![Worked examples](https://img.shields.io/badge/worked%20examples-every%20file-475569?style=flat-square)
 
-How requirements actually get collected: what to read, who to ask, how to run the room, and how to record what you were told so developers can trust it. 4 guides and 3 case studies from real engagements.
+How requirements actually get collected: what to read, who to ask, how to run the room, and how to record what you were told so developers can trust it. 5 guides and 3 case studies from real engagements.
 
 ## Kit
 
 | Guide | Use it to | Contains |
 |---|---|---|
+| :world_map: [Stakeholder map](kit/stakeholder-map.md) | Map who to involve before interviews start | Influence and interest grid, scoring guide, 10-role worked register |
 | :spiral_calendar: [Elicitation plan](kit/elicitation-plan.md) | Decide techniques and sequence before the first meeting | 7 techniques compared, 5-week sequence, stakeholder coverage |
 | :busts_in_silhouette: [Workshop facilitation](kit/workshop-facilitation.md) | Run a 90-minute session that ends in decisions | Agenda, 7 facilitation moves, 7 rule-finding questions, scorecard |
 | :speaking_head: [Interview guide](kit/interview-guide.md) | Get facts from 1 person in 45 minutes | 24 questions across 5 roles, answer-to-requirement table |
