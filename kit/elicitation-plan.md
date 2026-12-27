@@ -41,6 +41,8 @@ Rule: read first, ask second. A question the documents already answer wastes the
 
 ## 4. Stakeholder coverage
 
+Map the stakeholders first with the [stakeholder map](stakeholder-map.md): influence, interest, decision rights, preferred channel and risk if missed. Then track coverage of each group below.
+
 | Group | People | Technique | Sessions | Status |
 |---|---|---|---|---|
 | Operations analysts | 3 | Observation, interview | 4 | Done |
